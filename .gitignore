@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Raw datasets
+data/raw/
+
+# Experimental models
+models/*.joblib
+!models/robosense_hybrid_pipeline.joblib
+
+# Intermediate reports
+reports/*
+!reports/final_hybrid_comparison.csv
+!reports/final_hybrid_batch_performance.csv
+!reports/final_hybrid_predictions.csv
+!reports/final_gas_classification_predictions.csv
+!reports/logistic_classification_report.csv
+!reports/gas_wise_error_analysis.csv
+!reports/logistic_confusion_matrix.png
+!reports/gas_distribution.png
+!reports/concentration_distribution.png
+!reports/concentration_by_gas.png
+!reports/batch_distribution.png
+!reports/actual_vs_predicted_concentration.png
+!reports/regression_residuals.png
